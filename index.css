@@ -29,13 +29,17 @@ justify-content: space-evenly;
 
 #item-1{
 background-color: yellow;
+align-self: center;
 }
 
 #item-2{
 background-color: red;
+flex-grow:1 
 }
+
 #item-3{
 background-color: green;
+order:3;
 }
 #item-4{
 background-color: blue;

@@ -1,0 +1,93 @@
+:root {
+    radius:5px;
+    padding:10px;
+}
+.container{
+    display: grid;
+    border:1px solid black;
+    font-weight: 800;
+    text-transform: uppercase;
+    grid-gap:10px;
+    height: 100vh;
+    text-align: center;
+    grid-template-rows: repeat(3,1fr);
+    grid-template-columns: repeat(3,1fr);
+    /* grid-template-areas: "content1 content2 content2 content4"
+                         "content1 content3 content3 content4"
+                         "content1 content5 content6 content4"
+                         "content1 content7 content7 content4"    */
+
+       grid-template-areas:"content4 content4 content4"
+       "content1 content2 content3"
+       "content5 content6 content7"                 
+
+
+
+
+
+
+
+}
+
+#content1{
+    background-color: pink;
+    border-radius:var(--radius);
+    padding: var(--padding);
+       border:2px solid black;
+    border-radius: 8px;
+    justify-content: center;
+    grid-area: content1;
+    border: 1px solid black;
+    grid-gap:0.2rem;
+    justify-content: center;
+    align-content: center;
+}
+
+#content2{
+    background-color: orange;
+    border-radius:var(--radius);
+    padding: var(--padding);
+    grid-area: content2;
+       border:2px solid black;
+    border-radius: 8px;
+}
+#content3{
+    background-color: rgb(81, 81, 247);
+    border-radius:var(--radius);
+    padding: var(--padding);
+    grid-area: content3;
+       border:2px solid black;
+    border-radius: 8px;
+}
+#content4{
+    background-color:rgb(246, 98, 98) ;
+    border-radius:var(--radius);
+    padding: var(--padding);
+    grid-area: content4;
+       border:2px solid black;
+    border-radius: 8px;
+}
+#content5{
+    background-color: rgb(70, 65, 65);
+    border-radius:var(--radius);
+    padding: var(--padding);
+    grid-area: content5;
+      border:2px solid black;
+    border-radius: 8px;
+}
+#content6{
+    background-color: greenyellow;
+    border-radius:var(--radius);
+    padding: var(--padding);
+    grid-area:content6;
+       border:2px solid black;
+    border-radius: 8px;
+}
+#content7{
+    background-color: greenyellow;
+    border-radius:var(--radius);
+    padding: var(--padding);
+    grid-area:content7;
+    border:2px solid black;
+    border-radius: 8px;
+}
